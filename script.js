@@ -10,7 +10,7 @@ const defaultProducts = [
 const defaultAccounts = [
   {
     username: "admin",
-    password: "admin123",
+    password: "JonasPro11124",
     discord: "hugosmp-admin",
     role: "admin"
   }
